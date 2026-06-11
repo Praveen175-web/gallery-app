@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.box{
+    background-color: aqua;
+    width: 60%;
+    height: 500px;
+    margin-left: 200px;
+    margin-top: 20px;
+    
+}
+
+.pg{
+    color: black;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.form input {
+    display: block;
+    height: 20px;          /* increase height */
+    width: 200px;
+    margin-bottom: 30px; /* gap between inputs */
+    margin-top: 80px;
+    margin-left: 25%;
+    padding: 8px;
+    font-size: 16px;
+    border: 20px;
+}
+
+.button {
+    display: block;
+    height: 20px;
+    width: 100px;
+    background-color: red;
+    margin-left: 35%;
+    margin-bottom: 80px;
+    font-size: 16px;
+}
+
+.button:hover{
+    width: 150px;
+    height: 50px;
+    background-color:aliceblue;
+    transition: 2s;
+}
+
+.galbox{
+    background-color: rgb(218, 221, 160);
+    width: 100%;
+    height: 1000px;
+    justify-content: space-between;
+    
+}
+.Welcome{
+    color: rgb(64, 0, 255);
+    text-align: center;
+    padding-top: 20px;
+}
+
+.imagebox {
+    display: grid;
+    grid-template-columns: repeat(3,1fr); /* 3 images per row */
+    gap: 15px;                             /* space between images */
+    padding: 20px;
+}
+
+.photo {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;    /* prevents distortion */
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+
